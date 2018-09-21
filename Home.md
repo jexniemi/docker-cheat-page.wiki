@@ -12,6 +12,12 @@ Builds an image from Dockerfile
 
 https://docs.docker.com/engine/reference/commandline/build/
 
+## Creating a container with specified image
+
+`$ docker run --rm`
+
+* --rm Automatically removes the container when it exits
+
 ## Running commands in Docker container:
 
 To access docker container's command line, run:
