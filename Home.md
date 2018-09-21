@@ -35,7 +35,7 @@ https://docs.docker.com/engine/reference/commandline/exec/
 
 `$ docker ps`
 
-Shows your running docker containers. If you want to see all of your docker containers add `-a` flag.
+Add `-a` flag if you want to see all of your images (default shows only _running_ containers).
 
 ## Viewing your Docker images
 
