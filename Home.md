@@ -22,7 +22,7 @@ Docker run -command. Creates a container with specified image
 
 * `--rm` Automatically removes the container when it exits
 * `-d` Stands for 'detached'. Runs container as a daemon process (in the background, so it won't take up your terminal)
-* `-p port:port` Stands for 'publish'. First part specifies the host's port to be mapped and the second part specifies container's port that is published to the host
+* `-p <port>:<port>` Stands for 'publish'. First part specifies the host's port to be mapped and the second part specifies container's port that is published to the host
 * You can also replace `-p` flag with `-P` flag. The `-P` flag will publish all the ports you EXPOSEd in your Dockerfile and bind them to the host. Then you can remove the ports in the above command.
 
 You can also add `--name <containerName>` if you want to identify your containers more easily
