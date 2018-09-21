@@ -37,11 +37,15 @@ https://docs.docker.com/engine/reference/commandline/exec/
 
 Add `-a` flag if you want to see all of your images (default shows only _running_ containers).
 
+https://docs.docker.com/engine/reference/commandline/ps/
+
 ## Viewing your Docker images
 
 `$ docker images`
 
 Add `-a` flag if you want to see all of your images (default hides intermediate images).
+
+https://docs.docker.com/engine/reference/commandline/images/
 
 ## Removing dangling images
 
