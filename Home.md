@@ -1,9 +1,9 @@
 Welcome to the Docker-cheat-page wiki!
 
 
-## Docker build:
+## Building an image from Dockerfile:
 
-Builds an image from Dockerfile
+Docker build command
 
 `$ docker build --rm -t <name>:<optional-tag>`
 
