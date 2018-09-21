@@ -1,9 +1,11 @@
 Welcome to the Docker-cheat-page wiki!
 
 
-## Docker build commands:
+## Docker build:
 
 `docker build --rm -t <name>:<optional-tag>`
+
+Builds an image from docker file
 
 * --rm removes intermediate containers
 * -t is used to the container a name and an option tag
