@@ -12,9 +12,9 @@ Builds an image from Dockerfile
 
 https://docs.docker.com/engine/reference/commandline/build/
 
-## Docker run
+## Creating a container with specified image
 
-Creates a container with specified image
+Docker run command. Creates a container with specified image
 
 `$ docker run --rm -p 8080:8081`
 
