@@ -47,6 +47,12 @@ Add `-a` flag if you want to see all of your images (default hides intermediate 
 
 https://docs.docker.com/engine/reference/commandline/images/
 
+## Killing containers
+
+`$ docker kill <CONTAINER_ID>`
+
+https://docs.docker.com/engine/reference/commandline/kill/
+
 ## Removing dangling images
 
 `$ docker image prune`
