@@ -16,10 +16,11 @@ https://docs.docker.com/engine/reference/commandline/build/
 
 Docker run -command. Creates a container with specified image
 
-`$ docker run --rm -p 8080:8081`
+`$ docker run --rm -d -p 8080:8081`
 
 * `--rm` Automatically removes the container when it exits
 * `-p` Stands for 'publish'. First specifies host's port and then container's port that is published to the host
+* `-d` Stands for 'detached'. Runs container as a daemon process (in the background, so it won't take up your terminal)
 
 You can also add `--name <containerName>` if you want to identify your containers more easily
 
