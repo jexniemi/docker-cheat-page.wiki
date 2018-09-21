@@ -7,8 +7,8 @@ Docker build -command
 
 `$ docker build --rm -t <name>:<optional-tag>`
 
-* --rm removes intermediate containers
-* -t is used to the container a name and an option tag. If tag is not specified it will be 'latest'
+* `--rm` removes intermediate containers
+* `-t` is used to the container a name and an option tag. If tag is not specified it will be 'latest'
 
 https://docs.docker.com/engine/reference/commandline/build/
 
@@ -18,8 +18,8 @@ Docker run -command. Creates a container with specified image
 
 `$ docker run --rm -p 8080:8081`
 
-* --rm Automatically removes the container when it exits
-* -p Stands for 'publish'. First specifies host's port and then container's port that is published to the host
+* `--rm` Automatically removes the container when it exits
+* `-p` Stands for 'publish'. First specifies host's port and then container's port that is published to the host
 
 https://docs.docker.com/engine/reference/commandline/run/#extended-description
 
@@ -35,11 +35,13 @@ https://docs.docker.com/engine/reference/commandline/exec/
 
 `$ docker ps`
 
+Shows your running docker containers. If you want to see all of your docker containers add `-a` flag.
+
 ## Viewing your Docker images
 
 `$ docker images`
 
-Add -a flag if you want to see all of your images (default hides intermediate images).
+Add `-a` flag if you want to see all of your images (default hides intermediate images).
 
 ## Removing dangling images
 
