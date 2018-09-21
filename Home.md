@@ -3,20 +3,24 @@ Welcome to the Docker-cheat-page wiki!
 
 ## Docker build:
 
-`$ docker build --rm -t <name>:<optional-tag>`
-
 Builds an image from Dockerfile
+
+`$ docker build --rm -t <name>:<optional-tag>`
 
 * --rm removes intermediate containers
 * -t is used to the container a name and an option tag
 
 https://docs.docker.com/engine/reference/commandline/build/
 
-## Creating a container with specified image
+## Docker run
+
+Creates a container with specified image
 
 `$ docker run --rm`
 
 * --rm Automatically removes the container when it exits
+
+https://docs.docker.com/engine/reference/commandline/run/#extended-description
 
 ## Running commands in Docker container:
 
