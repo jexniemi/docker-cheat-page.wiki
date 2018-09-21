@@ -8,7 +8,7 @@ Docker build -command
 `$ docker build --rm -t <name>:<optional-tag>`
 
 * --rm removes intermediate containers
-* -t is used to the container a name and an option tag
+* -t is used to the container a name and an option tag. If tag is not specified it will be 'latest'
 
 https://docs.docker.com/engine/reference/commandline/build/
 
@@ -30,4 +30,9 @@ To access docker container's command line, run:
 `$ docker exec -it <container_name>`
 
 https://docs.docker.com/engine/reference/commandline/exec/
+
+
+## Viewing your Docker images
+
+`$ docker images`
 
