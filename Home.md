@@ -36,6 +36,12 @@ https://docs.docker.com/engine/reference/commandline/exec/
 
 `$ docker images`
 
-Add -a flag if you want to see all of your images (default hides intermediate images)
+Add -a flag if you want to see all of your images (default hides intermediate images).
+
+## Removing dangling images
+
+`$ docker image prune`
+
+https://docs.docker.com/engine/reference/commandline/image_prune/
 
 
