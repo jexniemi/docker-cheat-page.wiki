@@ -54,11 +54,15 @@ https://docs.docker.com/engine/reference/commandline/images/
 
 `$ docker kill <CONTAINER_ID>`
 
+Kills container
+
 https://docs.docker.com/engine/reference/commandline/kill/
 
 ## Removing dangling images
 
 `$ docker image prune`
+
+Removes unused docker images
 
 https://docs.docker.com/engine/reference/commandline/image_prune/
 
