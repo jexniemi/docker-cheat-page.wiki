@@ -16,9 +16,10 @@ https://docs.docker.com/engine/reference/commandline/build/
 
 Creates a container with specified image
 
-`$ docker run --rm`
+`$ docker run --rm -p 8080:8081`
 
 * --rm Automatically removes the container when it exits
+* -p First specifies host's port that is used to connect to the container and the container's port that is exposed to the outside
 
 https://docs.docker.com/engine/reference/commandline/run/#extended-description
 
