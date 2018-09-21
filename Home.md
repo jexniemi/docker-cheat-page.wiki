@@ -5,10 +5,12 @@ Welcome to the Docker-cheat-page wiki!
 
 Docker build -command
 
-`$ docker build --rm -t <name>:<optional-tag>`
+`$ docker build --rm -t <name>:<optional-tag>` <directory_with_dockerfile>
 
 * `--rm` removes intermediate containers
 * `-t` is used to the container a name and an option tag. If tag is not specified it will be 'latest'
+
+For example, if you want to create image from your current working directory, replace <directory_with_dockerfile> with '.'
 
 https://docs.docker.com/engine/reference/commandline/build/
 
