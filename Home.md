@@ -3,7 +3,7 @@ Welcome to the Docker-cheat-page wiki!
 
 ## Docker build:
 
-`docker build --rm -t <name>:<optional-tag>`
+`$ docker build --rm -t <name>:<optional-tag>`
 
 Builds an image from docker file
 
