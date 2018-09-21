@@ -31,6 +31,9 @@ To access docker container's command line, run:
 
 https://docs.docker.com/engine/reference/commandline/exec/
 
+## Viewing your Docker containers
+
+`$ docker ps`
 
 ## Viewing your Docker images
 
