@@ -16,7 +16,7 @@ https://docs.docker.com/engine/reference/commandline/build/
 
 Docker run -command. Creates a container with specified image
 
-`$ docker run --rm -d -p 8080:8081`
+`$ docker run --rm -d -p 8080:8081 <IMAGE>`
 
 * `--rm` Automatically removes the container when it exits
 * `-p` Stands for 'publish'. First specifies host's port and then container's port that is published to the host
@@ -66,5 +66,6 @@ Removes unused docker images
 
 https://docs.docker.com/engine/reference/commandline/image_prune/
 
-See more information about dangling images: https://www.projectatomic.io/blog/2015/07/what-are-docker-none-none-images/
+See more information about dangling images: 
+https://www.projectatomic.io/blog/2015/07/what-are-docker-none-none-images/
 
