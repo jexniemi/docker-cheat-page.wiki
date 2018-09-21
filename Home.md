@@ -21,6 +21,8 @@ Docker run -command. Creates a container with specified image
 * `--rm` Automatically removes the container when it exits
 * `-p` Stands for 'publish'. First specifies host's port and then container's port that is published to the host
 
+You can also add `--name <containerName>` if you want to identify your containers more easily
+
 https://docs.docker.com/engine/reference/commandline/run/#extended-description
 
 ## Running commands in Docker container:
