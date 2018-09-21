@@ -19,7 +19,7 @@ Docker run -command. Creates a container with specified image
 `$ docker run --rm -p 8080:8081`
 
 * --rm Automatically removes the container when it exits
-* -p P stands for 'publish'. First specifies host's port and then container's port that is published to the host
+* -p Stands for 'publish'. First specifies host's port and then container's port that is published to the host
 
 https://docs.docker.com/engine/reference/commandline/run/#extended-description
 
