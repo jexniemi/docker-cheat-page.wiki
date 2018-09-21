@@ -2,6 +2,10 @@ Welcome to the Docker-cheat-page wiki!
 
 
 
+
 ## Running commands in Docker container:
 
-`docker exec -it`
+To access docker container's command line, run:
+
+$ `docker exec -it <container_name>`
+
