@@ -3,7 +3,7 @@ Welcome to the Docker-cheat-page wiki!
 
 ## Building an image from Dockerfile:
 
-Docker build command
+Docker build -command
 
 `$ docker build --rm -t <name>:<optional-tag>`
 
@@ -14,7 +14,7 @@ https://docs.docker.com/engine/reference/commandline/build/
 
 ## Creating a container with specified image
 
-Docker run command. Creates a container with specified image
+Docker run -command. Creates a container with specified image
 
 `$ docker run --rm -p 8080:8081`
 
