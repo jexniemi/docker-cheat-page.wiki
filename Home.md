@@ -33,9 +33,15 @@ https://docs.docker.com/engine/reference/commandline/run/#extended-description
 
 To access docker container's command line, run:
 
-`$ docker exec -it <container_name>`
+`$ docker exec -it <CONTAINER>`
 
 https://docs.docker.com/engine/reference/commandline/exec/
+
+## Display amount of running containers and docker images
+
+`$ docker info`
+
+https://docs.docker.com/v17.12/engine/reference/commandline/info/
 
 ## Viewing your Docker containers
 
@@ -53,9 +59,19 @@ Add `-a` flag if you want to see all of your images (default hides intermediate 
 
 https://docs.docker.com/engine/reference/commandline/images/
 
+## Stop and remove docker container
+
+$ docker stop <CONTAINER>
+
+https://docs.docker.com/v17.12/engine/reference/commandline/stop/
+
+$ docker rm <CONTAINER>
+
+https://docs.docker.com/engine/reference/commandline/rm/
+
 ## Killing containers
 
-`$ docker kill <CONTAINER_ID>`
+`$ docker kill <CONTAINER>`
 
 Kills container
 
