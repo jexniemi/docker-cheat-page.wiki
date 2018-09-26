@@ -61,11 +61,11 @@ https://docs.docker.com/engine/reference/commandline/images/
 
 ## Stop and remove docker container
 
-$ docker stop <CONTAINER>
+`$ docker stop <CONTAINER>`
 
 https://docs.docker.com/v17.12/engine/reference/commandline/stop/
 
-$ docker rm <CONTAINER>
+`$ docker rm <CONTAINER>`
 
 https://docs.docker.com/engine/reference/commandline/rm/
 
