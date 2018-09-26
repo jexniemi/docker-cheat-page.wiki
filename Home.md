@@ -69,14 +69,6 @@ https://docs.docker.com/v17.12/engine/reference/commandline/stop/
 
 https://docs.docker.com/engine/reference/commandline/rm/
 
-## Killing containers
-
-`$ docker kill <CONTAINER>`
-
-Kills container
-
-https://docs.docker.com/engine/reference/commandline/kill/
-
 ## Removing dangling images
 
 `$ docker image prune`
